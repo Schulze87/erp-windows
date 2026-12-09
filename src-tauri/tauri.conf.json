@@ -11,7 +11,9 @@
         "title": "ERP",
         "width": 1200,
         "height": 800,
-        "fullscreen": true,
+        "maximized": true,
+        "decorations": true,
+        "resizable": true,
         "url": "http://192.168.115.245:50000/jKarat-web/jkarat.auth.profile.risc"
       }
     ]
