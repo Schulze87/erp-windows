@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "identifier": "com.example.erpwindows",
   "build": {
-    "frontendDist": "../dist"
+    "frontendDist": "http://192.168.115.245:50000/jKarat-web/jkarat.auth.profile.risc"
   },
   "app": {
     "windows": [
@@ -12,7 +12,7 @@
         "width": 1200,
         "height": 800,
         "fullscreen": true,
-        "url": "http://192.168.115.245:50000/jKarat-web/jkarat.auth.profile.risc?"
+        "url": "http://192.168.115.245:50000/jKarat-web/jkarat.auth.profile.risc"
       }
     ]
   },
