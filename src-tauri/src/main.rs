@@ -21,8 +21,23 @@ fn main() {
             #[cfg(windows)]
             {
                 use tauri::Manager;
+                use tauri::WebviewWindowBuilder;
+
+                // Wichtig: data_directory explizit auf ein dauerhaft beschreibbares Verzeichnis setzen
+                let data_dir = app.path().app_local_data_dir()?.join("webview");
+
+                let main_config = &app.config().app.windows[0];
+                let builder = WebviewWindowBuilder::from_config(app, main_config)?
+                    .data_directory(data_dir);
+
+                let window = builder.build()?;
+                enable_password_autosave(&window);
+            }
+            #[cfg(not(windows))]
+            {
+                use tauri::Manager;
                 if let Some(window) = app.get_webview_window("main") {
-                    enable_password_autosave(&window);
+                    let _ = window;
                 }
             }
             Ok(())
