@@ -1,0 +1,24 @@
+{
+  "productName": "ERP-Windows",
+  "version": "1.0.0",
+  "identifier": "com.example.erpwindows",
+  "build": {
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "ERP",
+        "width": 1200,
+        "height": 800,
+        "fullscreen": true,
+        "url": "https://www.test.de"
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["icons/icon.ico"]
+  }
+}
